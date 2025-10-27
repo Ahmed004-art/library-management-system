@@ -1,8 +1,9 @@
 # Library Management System
 
 Student: AHMED J KAMARA
+Class: DIT1101F
 Student ID:905005337
-Course: PROG211 - Object-Oriented Programming 1  
+Module: PROG211 - Object-Oriented Programming 1  
 Assignment: Mini Library Management System  
 
 ## What This Project Does
@@ -89,4 +90,5 @@ This will test if everything works correctly.
 - How to use tuples for fixed data
 - How to create functions in Python
 - How to test my code using assert
+
 - How to handle errors
